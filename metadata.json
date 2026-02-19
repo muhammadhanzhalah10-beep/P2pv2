@@ -1,0 +1,7 @@
+{
+  "name": "Nexus // Secure P2P",
+  "description": "Professional decentralized communication terminal.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
